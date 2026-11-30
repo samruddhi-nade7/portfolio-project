@@ -153,10 +153,11 @@
                     <hr class="divider divider-light" />
 
                     <p class="text-white-75 mb-4">
-                        Detail-oriented Computer Science graduate with a strong
-                        foundation in data analysis, databases, and programming.
-                        Hands-on experience with Python, SQL, HTML, CSS, PHP,
-                        and secure application development.
+                        <p>
+  Detail-oriented M.Sc. Data Science student with a B.Sc. in Computer Science and hands-on experience building 
+  automated ETL pipelines, relational databases, and data analytics solutions using Python, SQL, and PostgreSQL.
+</p>
+
                     </p>
 
                     <a class="btn btn-light btn-xl" href="#projects">
@@ -249,9 +250,7 @@
                         Programming
                     </h4>
 
-                    <p>
-                        Python, SQL, PHP
-                    </p>
+                    <p>Data Cleaning, ETL Pipelines, Pandas, SQLAlchemy, Statistics, Git</p>
 
                 </div>
 
@@ -304,106 +303,126 @@
     </section>
 
     <!-- Projects -->
-    <section class="page-section bg-light" id="projects">
+<section class="page-section bg-light" id="projects">
+    <div class="container">
+        <h2 class="text-center mt-0">Projects</h2>
+        <hr class="divider" />
 
-        <div class="container">
+        <div class="row">
 
-            <h2 class="text-center mt-0">
-                Projects
-            </h2>
-
-            <hr class="divider" />
-
-            <div class="row">
-
-                <!-- Project 1 -->
-                <div class="col-md-6 mb-4">
-
-                    <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100">
-
-                        <div class="mb-3">
-                            <i class="bi bi-globe2 fs-1 text-info"></i>
-                        </div>
-
-                        <h3 class="h4 mb-3 text-info">
-                            Campsite Booking Website
-                        </h3>
-
-                        <p class="text-light">
-                            Developed a full-stack web application using
-                            HTML, CSS, PHP, and MySQL.
-                            Implemented user authentication,
-                            booking management, and database integration.
-                        </p>
-
-                        <div class="mt-3">
-
-                            <span class="badge bg-info text-dark me-2">
-                                HTML
-                            </span>
-
-                            <span class="badge bg-info text-dark me-2">
-                                CSS
-                            </span>
-
-                            <span class="badge bg-info text-dark me-2">
-                                PHP
-                            </span>
-
-                            <span class="badge bg-info text-dark">
-                                MySQL
-                            </span>
-
-                        </div>
-
+            <!-- Project 1: Indian Food Delivery ETL Pipeline -->
+            <div class="col-md-6 mb-4">
+                <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <i class="bi bi-database-gear fs-1 text-info"></i>
                     </div>
-
-                </div>
-
-                <!-- Project 2 -->
-                <div class="col-md-6 mb-4">
-
-                    <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100">
-
-                        <div class="mb-3">
-                            <i class="bi bi-shield-lock fs-1 text-info"></i>
-                        </div>
-
-                        <h3 class="h4 mb-3 text-info">
-                            Secure File Encryption Tool
-                        </h3>
-
-                        <p class="text-light">
-                            Developed a Python Tkinter application
-                            to encrypt and decrypt files securely using
-                            AES-based encryption techniques for secure file handling.
-                        </p>
-
-                        <div class="mt-3">
-
-                            <span class="badge bg-info text-dark me-2">
-                                Python
-                            </span>
-
-                            <span class="badge bg-info text-dark me-2">
-                                Tkinter
-                            </span>
-
-                            <span class="badge bg-info text-dark">
-                                Encryption
-                            </span>
-
-                        </div>
-
+                    <h3 class="h4 mb-3 text-info">
+                        Indian Food Delivery ETL Pipeline
+                    </h3>
+                    <p class="text-light">
+                        Built an idempotent Python and PostgreSQL ETL pipeline featuring Pandas data validation, 
+                        invalid-record quarantine routing, ON CONFLICT incremental upserts, and automated run audit logging.
+                    </p>
+                    <div class="mt-3 mb-4">
+                        <span class="badge bg-info text-dark me-2">Python</span>
+                        <span class="badge bg-info text-dark me-2">Pandas</span>
+                        <span class="badge bg-info text-dark me-2">PostgreSQL</span>
+                        <span class="badge bg-info text-dark me-2">SQLAlchemy</span>
+                        <span class="badge bg-info text-dark">ETL</span>
                     </div>
-
+                    <div class="mt-auto">
+                        <a href="https://github.com/samruddhi-nade7/indian-food-deliver-etl.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">
+                            <i class="bi bi-github me-1"></i> View on GitHub
+                        </a>
+                    </div>
                 </div>
+            </div>
 
+            <!-- Project 2: ShopInsights E-Commerce Sales Analytics Dashboard -->
+            <div class="col-md-6 mb-4">
+                <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <i class="bi bi-graph-up-arrow fs-1 text-info"></i>
+                    </div>
+                    <h3 class="h4 mb-3 text-info">
+                        ShopInsights E-Commerce Sales Analytics Dashboard
+                    </h3>
+                    <p class="text-light">
+                        Interactive e-commerce sales analytics dashboard tracking revenue trends, product category performance, 
+                        regional sales distribution, and customer purchasing metrics for data-driven insights.
+                    </p>
+                    <div class="mt-3 mb-4">
+                        <span class="badge bg-info text-dark me-2">Data Analytics</span>
+                        <span class="badge bg-info text-dark me-2">Python</span>
+                        <span class="badge bg-info text-dark me-2">SQL</span>
+                        <span class="badge bg-info text-dark">Dashboard</span>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://github.com/samruddhi-nade7/shopinsights-e-commerce-sales-analytics-dashboard.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">
+                            <i class="bi bi-github me-1"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Secure File Encryption Tool -->
+            <div class="col-md-6 mb-4">
+                <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <i class="bi bi-shield-lock fs-1 text-info"></i>
+                    </div>
+                    <h3 class="h4 mb-3 text-info">
+                        Secure File Encryption Tool
+                    </h3>
+                    <p class="text-light">
+                        Developed a Python Tkinter application to encrypt and decrypt files securely using 
+                        AES-based encryption techniques for secure file handling.
+                    </p>
+                    <div class="mt-3 mb-4">
+                        <span class="badge bg-info text-dark me-2">Python</span>
+                        <span class="badge bg-info text-dark me-2">Tkinter</span>
+                        <span class="badge bg-info text-dark">Encryption</span>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://github.com/samruddhi-nade7/SecureFileTool.git" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">
+                            <i class="bi bi-github me-1"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Campsite Booking Website -->
+            <div class="col-md-6 mb-4">
+                <div class="card bg-dark text-white shadow-lg border-0 p-4 h-100 d-flex flex-column">
+                    <div class="mb-3">
+                        <i class="bi bi-globe2 fs-1 text-info"></i>
+                    </div>
+                    <h3 class="h4 mb-3 text-info">
+                        Campsite Booking Website
+                    </h3>
+                    <p class="text-light">
+                        Developed a full-stack web application using HTML, CSS, PHP, and MySQL. 
+                        Implemented user authentication, booking management, and database integration.
+                    </p>
+                    <div class="mt-3 mb-4">
+                        <span class="badge bg-info text-dark me-2">HTML</span>
+                        <span class="badge bg-info text-dark me-2">CSS</span>
+                        <span class="badge bg-info text-dark me-2">PHP</span>
+                        <span class="badge bg-info text-dark">MySQL</span>
+                    </div>
+                    <div class="mt-auto">
+                        <!-- Replace YOUR-LINKEDIN-URL with your LinkedIn profile or Campsite post URL -->
+                        <a href="https://lnkd.in/p/dwiJRKkf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">
+                            <i class="bi bi-linkedin me-1"></i> View on LinkedIn
+                        </a>
+                    </div>
+                </div>
             </div>
 
         </div>
+    </div>
+</section>
 
-    </section>
 
     <!-- Contact -->
     <section class="page-section" id="contact">
